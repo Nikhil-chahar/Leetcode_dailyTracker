@@ -10,16 +10,16 @@ class Solution {
             map.put(ch,al);
             al=(char)((int)al+1);
         }
-        System.out.print(map);
+        // System.out.print(map);
 
-        String ans = "";
+        StringBuilder sb = new StringBuilder();
         for(char ch : message.toCharArray()){
             if(ch == ' '){
-                ans += ' ';
+                sb.append(' ');
             }else{
-                ans += map.get(ch);
+                sb.append(map.get(ch));
             }
         }
-        return ans;
+        return sb.toString();
     }
 }
